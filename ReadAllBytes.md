@@ -1,5 +1,6 @@
 # Summary
 Calculates the difference between the current stream positon and stream length, allocates a new byte array of that size and reads the remainder of the stream into the array.
+Also available as an async overload returning an awaitable task.
 
 # Sample
 ```c#
